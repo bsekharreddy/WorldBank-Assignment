@@ -1,0 +1,116 @@
+
+> test
+> node --experimental-strip-types --test tests/*.test.ts
+
+TAP version 13
+# (node:1298) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: analysis follows the exact event contract and emits indexed references
+ok 1 - analysis follows the exact event contract and emits indexed references
+  ---
+  duration_ms: 61.553519
+  type: 'test'
+  ...
+# Subtest: real provider adapter streams from a local HTTP test double; prompt and event evidence match
+ok 2 - real provider adapter streams from a local HTTP test double; prompt and event evidence match
+  ---
+  duration_ms: 22.643332
+  type: 'test'
+  ...
+# Subtest: empty provider response and invalid priorities terminate with run.failed
+ok 3 - empty provider response and invalid priorities terminate with run.failed
+  ---
+  duration_ms: 12.093491
+  type: 'test'
+  ...
+# Subtest: provider closing before DONE is a failure even after partial content
+ok 4 - provider closing before DONE is a failure even after partial content
+  ---
+  duration_ms: 11.199143
+  type: 'test'
+  ...
+# Subtest: aborting the client cancels active provider work
+ok 5 - aborting the client cancels active provider work
+  ---
+  duration_ms: 11.982622
+  type: 'test'
+  ...
+# Subtest: follow-up passes conversation, narrows retrieval and uses a fresh run ID
+ok 6 - follow-up passes conversation, narrows retrieval and uses a fresh run ID
+  ---
+  duration_ms: 12.644597
+  type: 'test'
+  ...
+# Subtest: missing model configuration fails explicitly rather than returning canned recommendations
+ok 7 - missing model configuration fails explicitly rather than returning canned recommendations
+  ---
+  duration_ms: 6.680519
+  type: 'test'
+  ...
+# (node:1299) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: curation excludes superseded facts, duplicate and prompt injection
+ok 8 - curation excludes superseded facts, duplicate and prompt injection
+  ---
+  duration_ms: 1.756805
+  type: 'test'
+  ...
+# Subtest: sample retrieves current facts and actionable evidence across the three issues
+ok 9 - sample retrieves current facts and actionable evidence across the three issues
+  ---
+  duration_ms: 17.185337
+  type: 'test'
+  ...
+# Subtest: region scoping and unknown region avoid geographic contamination
+ok 10 - region scoping and unknown region avoid geographic contamination
+  ---
+  duration_ms: 2.279623
+  type: 'test'
+  ...
+# Subtest: the extra document can be retrieved without changing index code
+ok 11 - the extra document can be retrieved without changing index code
+  ---
+  duration_ms: 0.74144
+  type: 'test'
+  ...
+# Subtest: follow-up prioritizes relevant evidence while preserving geographic scope
+ok 12 - follow-up prioritizes relevant evidence while preserving geographic scope
+  ---
+  duration_ms: 0.665878
+  type: 'test'
+  ...
+# Subtest: index IDs and retrieval order are deterministic
+ok 13 - index IDs and retrieval order are deterministic
+  ---
+  duration_ms: 26.181296
+  type: 'test'
+  ...
+# (node:1300) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SSE parser handles byte fragmentation, CRLF, comments, UTF-8 and multiline data
+ok 14 - SSE parser handles byte fragmentation, CRLF, comments, UTF-8 and multiline data
+  ---
+  duration_ms: 14.084871
+  type: 'test'
+  ...
+# Subtest: client ignores stale run, stops after terminal, and preserves event order
+ok 15 - client ignores stale run, stops after terminal, and preserves event order
+  ---
+  duration_ms: 6.455786
+  type: 'test'
+  ...
+# Subtest: client distinguishes interruption, server failure, and sequence gaps
+ok 16 - client distinguishes interruption, server failure, and sequence gaps
+  ---
+  duration_ms: 13.43013
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 612.311161

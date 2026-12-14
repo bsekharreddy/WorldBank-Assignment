@@ -1,0 +1,13 @@
+{
+  "name": "regional-briefing-assistant", "private": true, "type": "module",
+  "workspaces": ["frontend"], "engines": {"node": ">=22.16.0"},
+  "scripts": {
+    "index": "node --experimental-strip-types backend/src/build-index.ts",
+    "backend": "node --env-file-if-exists=.env --experimental-strip-types backend/src/server.ts",
+    "frontend": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json && npm run typecheck --workspace frontend"
+  },
+  "devDependencies": {"typescript": "~5.8.3", "@types/node": "^22.15.0"}
+}

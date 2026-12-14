@@ -1,0 +1,1 @@
+Backend, shared types, stream client and tests TypeScript check exit code: 0

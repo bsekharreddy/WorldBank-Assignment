@@ -1,0 +1,8 @@
+{
+  "solana-briefing-pack.txt": {
+    "region": "Solana",
+    "excludePrefixes": ["SOLANA BRIEFING PACK", "1. OVERVIEW", "2. Employment", "--- page", "3. TRANSPORT", "4. Flooding", "5. HEALTH", "6. FUNDING", "7. REGIONAL DEVELOPMENT PLAN", "ANNEX A"],
+    "quarantineFrom": "ANNEX A",
+    "supersededPrefixes": ["2.1 Youth unemployment", "4.1 Flood risk overview"]
+  }
+}
